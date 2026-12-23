@@ -1,0 +1,50 @@
+{
+  "name": "dsh-midi-analyze",
+  "version": "0.1.0",
+  "description": "MIDI engineering-health analyzer for DeepSeek Harness: ranked batch summaries and full per-file reports.",
+  "license": "MIT",
+  "author": "Yuxiaoman",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dafeiyu-games/dsh-midi-analyze.git"
+  },
+  "homepage": "https://github.com/dafeiyu-games/dsh-midi-analyze#readme",
+  "bugs": {
+    "url": "https://github.com/dafeiyu-games/dsh-midi-analyze/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "midi",
+    "music-analysis"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "python test/test_analyzer.py && node test/tool-smoke.mjs",
+    "test:py": "python test/test_analyzer.py",
+    "test:node": "node test/tool-smoke.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

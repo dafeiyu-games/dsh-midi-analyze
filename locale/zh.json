@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MIDI 体检",
+    "description": "分析单个 MIDI 或整个目录，按 manifest/批次分组做同批排序摘要：每首给工程健康分、带证据的风险标记和关键特征；同时把完整 JSON/Markdown 报告和批次摘要落盘。会读取 piano_map_generate 与 piano_piece_generate 的 manifest 合并标题与声明 form（标题按 title、name、id、文件名逐级回退）。闸门直接 fail 解析错误、空/静音内容、满力度饱和（MIDI 里的削波代理）和极端密度；其余问题给 warn 并附证据。1–10 分是启发式工程健康分，不是听感评分，也不要求人耳复核。只在同一 manifest/批次组内排序，跨组分数不直接比较。"
+  }
+}

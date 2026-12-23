@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MIDI analyzer",
+    "description": "Analyze a MIDI file or a whole MIDI directory. Returns a compact, within-batch ranking with an engineering-health score, evidence-bearing risk flags, and key features per candidate, while writing complete per-file JSON/Markdown reports and batch summary files to disk. Reads piano_map_generate and piano_piece_generate manifests for titles and declared forms (title, name, id, filename fallback). The gate fails parse errors, empty or silent files, saturated full-velocity MIDI (the clipping proxy), and extreme density; other findings are warnings with evidence. The 1-10 health score is heuristic, not a listening-quality score, and no human listening step is required. Ranking is only within a manifest/batch group; scores across groups are not directly comparable."
+  }
+}

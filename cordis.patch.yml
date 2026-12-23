@@ -1,0 +1,4 @@
+- insert:
+    - id: midi-analyze
+      name: dsh-midi-analyze
+      config: {}
